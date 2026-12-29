@@ -1,5 +1,4 @@
 import 'package:dio/dio.dart';
-import 'package:flutter/material.dart';
 import 'package:githunt_flutter/core/config/date_filter.dart';
 import 'package:githunt_flutter/core/data/local/local_data_source.dart';
 import 'package:githunt_flutter/core/model/error_model.dart';
@@ -8,6 +7,7 @@ import 'package:githunt_flutter/core/model/repositories_data.dart';
 import 'package:githunt_flutter/core/config/data_state.dart';
 import 'package:githunt_flutter/core/data/remote/remote_data_source.dart';
 import 'package:githunt_flutter/core/model/language_model.dart';
+import 'package:material_ui/material_ui.dart';
 
 abstract class AppRepository {
   Color? getColorByLanguageName(String? name);

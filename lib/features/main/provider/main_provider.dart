@@ -1,8 +1,10 @@
-import 'package:flutter/material.dart';
+
+import 'package:githunt_flutter/core/config/data_state.dart';
 import 'package:githunt_flutter/core/config/date_filter.dart';
 import 'package:githunt_flutter/core/config/ui_state.dart';
 import 'package:githunt_flutter/core/model/repositories_data.dart';
 import 'package:githunt_flutter/core/repository/app_repository.dart';
+import 'package:material_ui/material_ui.dart';
 
 class MainProvider extends ChangeNotifier {
 

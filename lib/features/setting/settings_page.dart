@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+
 import 'package:flutter_smart_dialog/flutter_smart_dialog.dart';
 import 'package:githunt_flutter/core/const/ui_const.dart';
 import 'package:githunt_flutter/features/widget/confirm_token_clear_dialog.dart';
@@ -6,6 +6,7 @@ import 'package:githunt_flutter/features/widget/enter_token_dialog.dart';
 import 'package:githunt_flutter/pat_provider.dart';
 import 'package:githunt_flutter/theme_provider.dart';
 import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 import 'package:provider/provider.dart';
 

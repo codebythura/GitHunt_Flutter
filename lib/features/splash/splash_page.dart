@@ -1,6 +1,7 @@
-import 'package:flutter/material.dart';
+
 import 'package:go_router/go_router.dart';
 import 'package:githunt_flutter/core/const/route_const.dart';
+import 'package:material_ui/material_ui.dart';
 
 const _logoSize = 140.0;
 const _animationDuration = Duration(milliseconds: 400);

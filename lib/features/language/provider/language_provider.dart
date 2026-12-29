@@ -1,7 +1,8 @@
-import 'package:flutter/material.dart';
+
 import 'package:githunt_flutter/core/config/ui_state.dart';
 import 'package:githunt_flutter/core/model/language_model.dart';
 import 'package:githunt_flutter/core/repository/app_repository.dart';
+import 'package:material_ui/material_ui.dart';
 
 class LanguageProvider extends ChangeNotifier {
 

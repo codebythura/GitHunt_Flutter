@@ -1,6 +1,7 @@
-import 'package:flutter/material.dart';
+
 import 'package:flutter_smart_dialog/flutter_smart_dialog.dart';
 import 'package:githunt_flutter/core/const/ui_const.dart';
+import 'package:material_ui/material_ui.dart';
 
 class TokenClearConfirmDialog extends StatelessWidget {
 
