@@ -2,6 +2,7 @@
 import 'package:githunt_flutter/core/config/injector.dart';
 import 'package:githunt_flutter/core/const/route_const.dart';
 import 'package:githunt_flutter/ui/main/main_page.dart';
+import 'package:githunt_flutter/ui/main/new_main_page.dart';
 import 'package:githunt_flutter/ui/main/provider/main_provider.dart';
 import 'package:githunt_flutter/ui/setting/settings_page.dart';
 import 'package:githunt_flutter/ui/splash/splash_page.dart';
@@ -21,7 +22,8 @@ final GoRouter appRouter = GoRouter(
         builder: (_, __) {
           return ChangeNotifierProvider(
             create: (_) => MainProvider(repository: injector.get()),
-            child: const MainPage(),
+            // child: const MainPage(),
+            child: const NewMainPage(),
           );
         },
         routes: [

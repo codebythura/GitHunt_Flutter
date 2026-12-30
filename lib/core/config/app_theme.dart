@@ -38,11 +38,10 @@ abstract final class AppTheme {
     return baseTheme.copyWith(
       textTheme: GoogleFonts.spaceGroteskTextTheme(baseTheme.textTheme),
     );
-
   }
 
   static ThemeData buildDarkTheme() {
-    ColorScheme colorScheme = .light(
+    ColorScheme colorScheme = .dark(
       primary: Color(0xFFC3C0FF),
       primaryContainer: Color(0xFF4338CA),
       secondary: Color(0xFFB9C7DF),
@@ -73,6 +72,8 @@ abstract final class AppTheme {
       colorScheme: colorScheme,
     );
 
-    return baseTheme.copyWith(textTheme: GoogleFonts.spaceGroteskTextTheme());
+    return baseTheme.copyWith(
+      textTheme: GoogleFonts.spaceGroteskTextTheme(baseTheme.textTheme),
+    );
   }
 }
