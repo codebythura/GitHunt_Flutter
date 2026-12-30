@@ -1,10 +1,10 @@
 
 import 'package:githunt_flutter/core/config/injector.dart';
 import 'package:githunt_flutter/core/const/route_const.dart';
-import 'package:githunt_flutter/features/main/main_page.dart';
-import 'package:githunt_flutter/features/main/provider/main_provider.dart';
-import 'package:githunt_flutter/features/setting/settings_page.dart';
-import 'package:githunt_flutter/features/splash/splash_page.dart';
+import 'package:githunt_flutter/ui/main/main_page.dart';
+import 'package:githunt_flutter/ui/main/provider/main_provider.dart';
+import 'package:githunt_flutter/ui/setting/settings_page.dart';
+import 'package:githunt_flutter/ui/splash/splash_page.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';

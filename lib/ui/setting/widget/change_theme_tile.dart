@@ -13,8 +13,8 @@ class _ChangeThemeTile extends StatelessWidget {
           }
         });
       },
-      title: const Text('Change theme'),
-      subtitle: const Text('Tap to change the theme'),
+      title: const Text('Change themes'),
+      subtitle: const Text('Tap to change the themes'),
     );
   }
 

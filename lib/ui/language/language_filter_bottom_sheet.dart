@@ -5,7 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 import 'package:githunt_flutter/core/const/ui_const.dart';
 import 'package:githunt_flutter/core/model/language_model.dart';
-import 'package:githunt_flutter/features/language/provider/language_provider.dart';
+import 'package:githunt_flutter/ui/language/provider/language_provider.dart';
 
 part 'widget/search.dart';
 part 'widget/language_list.dart';

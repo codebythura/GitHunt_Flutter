@@ -90,7 +90,7 @@ class _ThemeChangeBottomSheetState extends State<_ThemeChangeBottomSheet> {
         children: [
           const Expanded(
             child: Text(
-              'Change theme',
+              'Change themes',
               style: TextStyle(
                 fontSize: 18.0,
                 fontWeight: FontWeight.w600,
